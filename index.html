@@ -1,87 +1,38 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Люди, Осколки и Владыки</title>
-<link rel="stylesheet" href="landing.css">
-</head>
-<body>
-
-<header class="lp-hero">
-  <div class="lp-hero-inner">
-    <div class="lp-badge">Стратегия · Фэнтези · GURPS</div>
-    <h1>🌍 Люди, Осколки и Владыки</h1>
-    <p class="lp-sub">Соберите астральный мир из осколков, развивайте технологии, управляйте расами и ведите свой народ к процветанию.</p>
-  </div>
-</header>
-
-<main class="lp-main">
-
-  <section class="lp-section">
-    <h2>Три шага к вашей саге</h2>
-    <div class="lp-grid lp-grid-3">
-      <a href="rules.html" class="lp-link-card">
-        <div class="lp-icon">📖</div>
-        <h3>Правила</h3>
-        <p>Полные правила: расы, технологии, здания, армия, ресурсы и баланс.</p>
-        <span class="lp-card-btn">Читать правила →</span>
-      </a>
-      <a href="calculator.html" class="lp-link-card">
-        <div class="lp-icon">🎲</div>
-        <h3>Калькулятор</h3>
-        <p>Создайте свой первый мир: выберите расу, осколки, технологии и отряды.</p>
-        <span class="lp-card-btn">Создать мир →</span>
-      </a>
-      <a href="game.html" class="lp-link-card" id="gameLink">
-        <div class="lp-icon">⚔️</div>
-        <h3>Игра</h3>
-        <p>Управляйте своим миром по ходам: исследования, стройка, найм, события.</p>
-        <span class="lp-card-btn">Продолжить игру →</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="lp-section">
-    <h2>О чём это</h2>
-    <p>Вы — Владыка, собирающий осколки разбитого мира в единое целое. Каждый осколок населён расой со своими сильными сторонами и слабостями. Развивайте технологии, стройте здания, нанимайте войска, ведите дипломатию.</p>
-    <p>Правила основаны на книгах <strong>GURPS</strong> (Low-Tech Companion 3, Realm Management, Mass Combat) и адаптированы под нарративный стиль вроде <em>King of Dragon Pass</em>.</p>
-  </section>
-
-  <section class="lp-section">
-    <h2>Что вас ждёт</h2>
-    <div class="lp-grid">
-      <div class="lp-card"><div class="lp-icon">🏝️</div><h3>Осколки</h3><p>От Крохотного (2 mi²) до Колоссального (69.5 mi²).</p></div>
-      <div class="lp-card"><div class="lp-icon">🌍</div><h3>14 рас</h3><p>Люди, эльфы, гномы, орки, нежить, драконы — с кармой и специализациями.</p></div>
-      <div class="lp-card"><div class="lp-icon">🔬</div><h3>20 технологий</h3><p>По 6 уровней. Эфф. TL влияет на урожайность, ресурсы и армию.</p></div>
-      <div class="lp-card"><div class="lp-icon">⚔️</div><h3>Ходы и армия</h3><p>Найм, содержание, голод, недовольство. Каждый ход — новые решения.</p></div>
-    </div>
-  </section>
-
-  <section class="lp-section lp-cta-section">
-    <h2>Готовы начать?</h2>
-    <p>Создайте свой мир в калькуляторе или продолжите уже начатую сагу.</p>
-    <a href="calculator.html" class="lp-cta">🎲 Создать мир</a>
-    <a href="game.html" class="lp-cta lp-cta-secondary">⚔️ Продолжить игру</a>
-  </section>
-
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Астральные цивилизации — проект ВА</title>
+<link rel="stylesheet" href="project.css">
+<meta name="description" content="Рабочая документация стратегической системы Астральные цивилизации.">
+</head><body>
+<header class="site-header">
+<a class="brand" href="index.html">АСТРАЛЬНЫЕ ЦИВИЛИЗАЦИИ · ВА</a>
+<nav class="nav" aria-label="Основная навигация">
+<a href="index.html" aria-current="page">Обзор</a><a href="rules.html">Каркас системы</a><a href="decisions.html">Принятые решения</a><a href="changelog.html">Журнал изменений</a>
+</nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow">Рабочая редакция · 15 декабря 2026</div>
+<h1>Астральные цивилизации</h1>
+<p class="lead">Проектирование стратегической системы на основе ВА-34. Миры состоят из парящих в пустоте осколков; игроки управляют мирами, развивают общество, экономику и технологии, взаимодействуют с другими Владыками.</p>
+<p class="meta">Это документация проектируемой системы, а не утверждение, что все её разделы уже завершены или реализованы в игровом движке.</p>
+</section>
+<h2>Рабочие материалы</h2>
+<div class="grid">
+<a class="card" href="rules.html"><h3>Каркас системы →</h3><p>Структура хода ВА, действия, экономика, население, технологии и принципы баланса.</p></a>
+<a class="card" href="decisions.html"><h3>Принятые решения →</h3><p>Только согласованные положения. Предложения и отложенные вопросы вынесены отдельно.</p></a>
+<a class="card" href="changelog.html"><h3>Журнал изменений →</h3><p>История содержательных обновлений сайта и документации с датами.</p></a>
+</div>
+<h2>Состояние разработки</h2>
+<div class="grid">
+<section class="panel"><span class="status accepted">Согласовано</span><h3>Экономический каркас</h3><p>Пять основных показателей: Еда, Население, Знания, Энергия и Производство. Производство накапливается в общем резерве мира.</p></section>
+<section class="panel"><span class="status accepted">Согласовано</span><h3>Ход и действия</h3><p>Сохраняется порядок хода ВА. Основные действия выполняются вне мира, дополнительные — внутри мира. Заявка фиксируется и оплачивается в начале хода.</p></section>
+<section class="panel"><span class="status proposed">В работе</span><h3>Адаптация Realm Management</h3><p>Сопоставление манёвров GURPS с действиями ВА. Добыча и производство рассматриваются как возможные отдельные действия, но ещё не утверждены.</p></section>
+<section class="panel"><span class="status deferred">Позже</span><h3>Военная система</h3><p>Тактики боя и военные приказы будут разбираться отдельно при адаптации GURPS Mass Combat.</p></section>
+</div>
+<div class="callout"><strong>Принцип баланса:</strong> не допускать снежного кома. Размер мира, население и накопленные ресурсы сами по себе не должны автоматически увеличивать базовое число стратегических действий или ускорять развитие по нарастающей.</div>
+<h2>Важно о старом прототипе</h2>
+<p class="small">Старые страницы калькулятора и симулятора убраны из основной навигации: они описывают прежнюю модель с Эссенцией, AP, Материей и другими правилами. Их исходный код сохранён в репозитории как исторический прототип и не является актуальной реализацией.</p>
 </main>
-
-<footer class="lp-footer">
-  Люди, Осколки и Владыки · Фанатский проект на основе правил GURPS
-</footer>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const hasSave = localStorage.getItem('va_game_state');
-  if (!hasSave) {
-    const link = document.getElementById('gameLink');
-    link.querySelector('p').textContent = 'Начните с создания мира в калькуляторе.';
-    link.querySelector('.lp-card-btn').textContent = 'Сначала создайте мир →';
-    link.href = 'calculator.html';
-  }
-});
-</script>
-
-</body>
-</html>
+<footer class="site-footer">Астральные цивилизации · Проектирование стратегической системы на основе ВА-34. Статусы решений указаны явно: принято, предложение, отложено.</footer>
+</body></html>
