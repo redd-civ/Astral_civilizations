@@ -1,0 +1,30 @@
+/* Astral Civilizations — current project documentation */
+:root{color-scheme:dark;--bg:#101a20;--ink:#edf2eb;--muted:#b7c5c3;--line:#40545a;--gold:#d7b477;--green:#88b8a0;--blue:#9abbd0;--amber:#d9b36f;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 15% 0%,#20343d 0,var(--bg) 42rem);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:#e7c98f;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#fff0c9}
+.site-header,main,.site-footer{width:min(var(--max),calc(100% - 36px));margin-inline:auto}
+.site-header{padding:22px 0 12px}.brand{color:var(--ink);text-decoration:none;font-weight:800;letter-spacing:.02em}
+.nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nav a{color:var(--muted);text-decoration:none;font-size:.94rem}.nav a[aria-current=page]{color:var(--gold);font-weight:700}
+main{padding:24px 0 64px}.hero{padding:34px clamp(20px,5vw,52px);border:1px solid var(--line);border-radius:22px;background:linear-gradient(140deg,rgba(42,68,76,.94),rgba(25,41,49,.97));box-shadow:0 18px 48px rgba(0,0,0,.2)}
+.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1,h2,h3{line-height:1.2}h1{margin:10px 0 14px;font-size:clamp(2rem,5vw,3.2rem)}h2{margin:42px 0 16px;font-size:clamp(1.45rem,3vw,2rem)}h3{margin:24px 0 10px;font-size:1.15rem;color:#f0d7a7}
+p{margin:10px 0 14px}.lead{max-width:760px;color:#d2dfd9;font-size:1.1rem}.meta,.small{color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:20px 0}
+.card{display:block;padding:20px;border:1px solid var(--line);border-radius:16px;background:rgba(29,46,55,.88);color:var(--ink);text-decoration:none;transition:transform .15s ease,border-color .15s ease}
+a.card:hover{transform:translateY(-2px);border-color:var(--gold);color:var(--ink)}.card h3{margin-top:0}.card p{margin-bottom:0;color:var(--muted)}
+.panel{padding:20px 22px;margin:16px 0;border:1px solid var(--line);border-radius:14px;background:rgba(29,46,55,.82)}.panel.soft{background:rgba(34,55,65,.66)}
+.status{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;font-size:.74rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.status.accepted{color:var(--green);border-color:#537968}.status.proposed{color:var(--amber);border-color:#78643e}.status.deferred{color:var(--blue);border-color:#536e7c}.status.legacy{color:#d6aaa2;border-color:#76554f}
+ul,ol{padding-left:1.35rem}li{margin:6px 0}table{width:100%;border-collapse:collapse;margin:14px 0 20px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--gold);font-size:.88rem;font-weight:800;background:rgba(255,255,255,.025)}td{color:#dce5df}tr:last-child td{border-bottom:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}.table-wrap table{margin:0;min-width:580px}
+.callout{border-left:4px solid var(--gold);padding:12px 16px;background:rgba(215,180,119,.08);border-radius:0 10px 10px 0;margin:18px 0}
+.callout p:last-child{margin-bottom:0}.section-intro{max-width:780px;color:var(--muted)}
+.phase-list{counter-reset:phase;list-style:none;padding:0}.phase-list li{counter-increment:phase;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.phase-list li::before{content:counter(phase);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;color:var(--bg);background:var(--gold);font-weight:900}
+.rule-list{display:grid;gap:10px;padding:0;list-style:none}.rule-list li{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:rgba(29,46,55,.55)}
+.anchor-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 28px}.anchor-nav a{padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);text-decoration:none;font-size:.86rem}
+.site-footer{padding:22px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+@media(max-width:640px){.site-header,main,.site-footer{width:min(var(--max),calc(100% - 24px))}.hero{border-radius:16px}th,td{padding:8px 9px}}
