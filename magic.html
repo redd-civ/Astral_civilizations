@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Магическая система — Астральные цивилизации</title><meta name="description" content="Девять базовых магических школ, специализации, составные направления и круговая схема системы Astral_Civilizations.">
+<link rel="stylesheet" href="project.css">
+<style>
+.magic-hero{position:relative;overflow:hidden}.magic-hero:after{content:"";position:absolute;width:380px;height:380px;right:-110px;top:-150px;border:1px solid #8e9da0;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05,0 0 0 90px #ffffff03;pointer-events:none}
+.wheel-wrap{padding:18px;border:1px solid var(--line);border-radius:22px;background:radial-gradient(circle,#263e49,#17272f 70%);max-width:820px;margin:18px auto}.wheel{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;color:var(--muted);font-size:.88rem}.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--dot);margin-right:7px}
+.school-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:18px;margin:22px 0}
+.school-card{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,#203640,#17272f 72%);box-shadow:0 12px 30px #0002}
+.school-art{height:130px;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--school) 16%,transparent),transparent 65%);border-bottom:1px solid #ffffff12}
+.school-art svg{width:100%;height:130px}.school-body{padding:18px 20px 20px}.school-kicker{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:var(--school);font-weight:800}.school-body h3{margin:4px 0 8px;font-size:1.55rem;color:var(--school)}.school-body h4{margin:20px 0 7px;color:#e5d2ac;font-size:.95rem}.school-body ul{margin:6px 0 10px}.school-body li{margin:4px 0}.boundary{padding:11px 13px;border-left:3px solid var(--school);border-radius:0 9px 9px 0;background:#ffffff08;color:#cbd8d3;font-size:.92rem;margin-top:16px}
+.status-key{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.key{border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:.8rem;color:var(--muted)}.key.accepted{border-color:#537968;color:#a6d4b8}.key.working{border-color:#8b7447;color:#e4c17e}.key.open{border-color:#536e7c;color:#b9d1df}
+.diagram-note{max-width:760px;margin:12px auto;color:var(--muted);text-align:center;font-size:.9rem}
+.matrix{overflow-x:auto;border:1px solid var(--line);border-radius:12px}.matrix table{min-width:650px;margin:0}
+.pathway{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}.pathway article{padding:16px;border:1px solid var(--line);border-radius:13px;background:#1d3039}.pathway h3{margin:0 0 7px;font-size:1.02rem}.pathway p{margin:0;color:var(--muted);font-size:.92rem}
+@media(max-width:640px){.wheel-wrap{padding:6px;border-radius:14px}.school-body{padding:15px}.magic-hero:after{opacity:.35}}
+</style></head>
+<body><header class="site-header"><a class="brand" href="index.html">АСТРАЛЬНЫЕ ЦИВИЛИЗАЦИИ · ВА</a>
+<nav class="nav" aria-label="Основная навигация"><a href="index.html">Обзор</a><a href="rules.html">Каркас системы</a><a href="magic.html" aria-current="page">Магическая система</a><a href="decisions.html">Принятые решения</a><a href="changelog.html">Журнал изменений</a></nav></header>
+<main>
+<section class="hero magic-hero"><div class="eyebrow">Магическая система · рабочая редакция · 26 декабря 2026</div><h1>Девять школ — единая магическая система</h1><p class="lead">Магия строится на девяти фундаментальных школах. Из них формируются внутренние специализации, межшкольные специализации и более узкие составные школы. Конкретные эффекты не требуют отдельной школы каждый раз.</p><p class="meta">Статусы на странице разделены: фундаментальные определения утверждены; каталог производных направлений — рабочая модель для проверки.</p></section>
+<div class="status-key"><span class="key accepted">Утверждено: 9 базовых школ и архитектура уровней</span><span class="key working">Рабочие примеры и классификация</span><span class="key open">Численные правила и полный каталог открыты</span></div>
+<h2>Круговая схема магической системы</h2><p class="section-intro">Девять школ образуют единый фундамент. Линии показывают, что каждая школа может сочетаться с другими; они не означают, что все пары автоматически становятся отдельными дисциплинами.</p>
+<div class="wheel-wrap"><svg class="wheel" viewBox="0 0 800 800" role="img" aria-label="Круговая схема девяти базовых магических школ">
+<defs><radialGradient id="core"><stop stop-color="#324b58"/><stop offset="1" stop-color="#17272f"/></radialGradient></defs>
+<circle cx="400" cy="400" r="330" fill="none" stroke="#60747a" stroke-width="2" stroke-dasharray="5 9"/>
+<circle cx="400" cy="400" r="205" fill="none" stroke="#53666d" stroke-width="1.5"/>
+<line x1="400" y1="400" x2="400" y2="122" stroke="#f08a55" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="578.694955492858" y2="187.0396448129241" stroke="#65b9dc" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="673.7765553373938" y2="351.72580660859336" stroke="#a9c8d8" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="640.7550622520739" y2="539" stroke="#c5a77b" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="495.08159984453596" y2="661.2345485784825" stroke="#83c58d" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="304.9184001554641" y2="661.2345485784825" stroke="#a99abf" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="159.2449377479261" y2="539.0000000000001" stroke="#d5bb72" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="126.22344466260614" y2="351.7258066085935" stroke="#c27d78" stroke-opacity=".38" stroke-width="2"/><line x1="400" y1="400" x2="221.30504450714201" y2="187.03964481292414" stroke="#b69be7" stroke-opacity=".38" stroke-width="2"/>
+<g><circle cx="400" cy="122" r="62" fill="#1d3039" stroke="#f08a55" stroke-width="4"/><circle cx="400" cy="122" r="51" fill="#f08a55" fill-opacity=".12"/><text x="400" y="114" fill="#f08a55" text-anchor="middle" font-size="29" font-weight="700">✦</text><text x="400" y="145" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Огонь</text></g><g><circle cx="578.694955492858" cy="187.0396448129241" r="62" fill="#1d3039" stroke="#65b9dc" stroke-width="4"/><circle cx="578.694955492858" cy="187.0396448129241" r="51" fill="#65b9dc" fill-opacity=".12"/><text x="578.694955492858" y="179.0396448129241" fill="#65b9dc" text-anchor="middle" font-size="29" font-weight="700">≈</text><text x="578.694955492858" y="210.0396448129241" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Вода</text></g><g><circle cx="673.7765553373938" cy="351.72580660859336" r="62" fill="#1d3039" stroke="#a9c8d8" stroke-width="4"/><circle cx="673.7765553373938" cy="351.72580660859336" r="51" fill="#a9c8d8" fill-opacity=".12"/><text x="673.7765553373938" y="343.72580660859336" fill="#a9c8d8" text-anchor="middle" font-size="29" font-weight="700">〰</text><text x="673.7765553373938" y="374.72580660859336" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Воздух</text></g><g><circle cx="640.7550622520739" cy="539" r="62" fill="#1d3039" stroke="#c5a77b" stroke-width="4"/><circle cx="640.7550622520739" cy="539" r="51" fill="#c5a77b" fill-opacity=".12"/><text x="640.7550622520739" y="531" fill="#c5a77b" text-anchor="middle" font-size="29" font-weight="700">◆</text><text x="640.7550622520739" y="562" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Земля</text></g><g><circle cx="495.08159984453596" cy="661.2345485784825" r="62" fill="#1d3039" stroke="#83c58d" stroke-width="4"/><circle cx="495.08159984453596" cy="661.2345485784825" r="51" fill="#83c58d" fill-opacity=".12"/><text x="495.08159984453596" y="653.2345485784825" fill="#83c58d" text-anchor="middle" font-size="29" font-weight="700">❧</text><text x="495.08159984453596" y="684.2345485784825" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Жизнь</text></g><g><circle cx="304.9184001554641" cy="661.2345485784825" r="62" fill="#1d3039" stroke="#a99abf" stroke-width="4"/><circle cx="304.9184001554641" cy="661.2345485784825" r="51" fill="#a99abf" fill-opacity=".12"/><text x="304.9184001554641" y="653.2345485784825" fill="#a99abf" text-anchor="middle" font-size="29" font-weight="700">☾</text><text x="304.9184001554641" y="684.2345485784825" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Смерть</text></g><g><circle cx="159.2449377479261" cy="539.0000000000001" r="62" fill="#1d3039" stroke="#d5bb72" stroke-width="4"/><circle cx="159.2449377479261" cy="539.0000000000001" r="51" fill="#d5bb72" fill-opacity=".12"/><text x="159.2449377479261" y="531.0000000000001" fill="#d5bb72" text-anchor="middle" font-size="29" font-weight="700">✺</text><text x="159.2449377479261" y="562.0000000000001" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Развитие</text></g><g><circle cx="126.22344466260614" cy="351.7258066085935" r="62" fill="#1d3039" stroke="#c27d78" stroke-width="4"/><circle cx="126.22344466260614" cy="351.7258066085935" r="51" fill="#c27d78" fill-opacity=".12"/><text x="126.22344466260614" y="343.7258066085935" fill="#c27d78" text-anchor="middle" font-size="29" font-weight="700">⌁</text><text x="126.22344466260614" y="374.7258066085935" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Энтропия</text></g><g><circle cx="221.30504450714201" cy="187.03964481292414" r="62" fill="#1d3039" stroke="#b69be7" stroke-width="4"/><circle cx="221.30504450714201" cy="187.03964481292414" r="51" fill="#b69be7" fill-opacity=".12"/><text x="221.30504450714201" y="179.03964481292414" fill="#b69be7" text-anchor="middle" font-size="29" font-weight="700">◈</text><text x="221.30504450714201" y="210.03964481292414" fill="#f3f1e8" text-anchor="middle" font-size="16" font-weight="700">Эфир</text></g>
+<circle cx="400" cy="400" r="125" fill="url(#core)" stroke="#d7b477" stroke-width="2.5"/>
+<text x="400" y="376" fill="#d7b477" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="3">МАГИЯ</text>
+<text x="400" y="415" fill="#f3f1e8" text-anchor="middle" font-size="30" font-weight="800">9 школ</text>
+<text x="400" y="445" fill="#b7c5c3" text-anchor="middle" font-size="14">единый фундамент</text>
+</svg></div>
+<div class="legend"><span style="--dot:#65b9dc">Стихийные школы</span><span style="--dot:#83c58d">Жизнь и фундаментальные процессы</span><span style="--dot:#b69be7">Тонкая реальность</span></div>
+<p class="diagram-note">Схема концептуальная: положение узлов не задаёт иерархию, силу или обязательные связи.</p>
+<h2>Архитектура направлений</h2>
+<div class="pathway">
+<article><h3>Уровень I · Базовые школы</h3><p>Девять фундаментальных принципов с широким спектром возможностей.</p></article>
+<article><h3>Уровень I,5 · Специализации</h3><p>Узкие направления внутри одной школы или на пересечении нескольких школ. Не дают полного владения компонентами.</p></article>
+<article><h3>Уровень II · Составные школы</h3><p>Самостоятельные области с собственной системой эффектов и мастерства. Уже по спектру, но могут быть эффективнее в своей области.</p></article>
+</div>
+<div class="callout"><strong>Не каждый эффект — специализация.</strong> «Огненный шар» — конкретный эффект Огня. Лёд — более широкая группа эффектов и потому может быть специализацией Воды. Магма может быть специализацией на пересечении Огня и Земли.</div>
+<h2>Девять базовых школ и предварительные каталоги</h2>
+<p class="section-intro">Определения школ ниже соответствуют утверждённому фундаменту. Перечни внутренних и межшкольных направлений приведены как рабочие кандидаты: они требуют твоей проверки и не становятся автоматически игровыми правилами.</p>
+<div class="school-grid"><article class="school-card" style="--school:#f08a55">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Огонь">
+<defs><radialGradient id="g0"><stop stop-color="#f08a55" stop-opacity=".55"/><stop offset="1" stop-color="#f08a55" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g0)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#f08a55" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#f08a55" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#f08a55" fill-opacity=".13" stroke="#f08a55" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#f08a55" font-weight="700">✦</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Стихийные школы</div><h3>Огонь</h3><p>Горение, пламя, жар, передача тепла и преобразование вещества посредством огня.</p>
+<h4>Внутренние специализации</h4><ul><li>Пламя и управление огнём</li><li>Жар и температурное воздействие</li><li>Горение и поддержание реакции</li><li>Передача и распределение тепла</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Огонь + Земля — магма, плавление пород и минералов</li><li>Огонь + Воздух — горячие потоки, огненные вихри</li><li>Огонь + Вода — управление кипением и фазовыми переходами</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Огонь не даёт полного контроля над дымом, газами, металлами или жидкостями. Он отвечает за огонь и тепловые процессы.</div></div></article><article class="school-card" style="--school:#65b9dc">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Вода">
+<defs><radialGradient id="g1"><stop stop-color="#65b9dc" stop-opacity=".55"/><stop offset="1" stop-color="#65b9dc" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g1)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#65b9dc" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#65b9dc" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#65b9dc" fill-opacity=".13" stroke="#65b9dc" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#65b9dc" font-weight="700">≈</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Стихийные школы</div><h3>Вода</h3><p>Жидкости, текучесть, растворение, давление и свойства водной среды.</p>
+<h4>Внутренние специализации</h4><ul><li>Жидкости и текучесть</li><li>Лёд и замораживание</li><li>Растворы и растворение</li><li>Давление и поведение водной среды</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Вода + Огонь — пар и фазовые переходы</li><li>Вода + Воздух — туман, облака и атмосферная влажность</li><li>Вода + Земля — глина, грязь и водонасыщенный грунт</li><li>Вода + Жизнь — жидкости живого организма</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Лёд — специализация Воды. Управление температурой и теплопередачей относится к Огню; их сочетание расширяет контроль над фазовыми переходами.</div></div></article><article class="school-card" style="--school:#a9c8d8">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Воздух">
+<defs><radialGradient id="g2"><stop stop-color="#a9c8d8" stop-opacity=".55"/><stop offset="1" stop-color="#a9c8d8" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g2)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#a9c8d8" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#a9c8d8" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#a9c8d8" fill-opacity=".13" stroke="#a9c8d8" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#a9c8d8" font-weight="700">〰</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Стихийные школы</div><h3>Воздух</h3><p>Газы, ветер, атмосферные явления, движение воздушных масс; звук как распространение колебаний в среде.</p>
+<h4>Внутренние специализации</h4><ul><li>Ветер и воздушные потоки</li><li>Газовая среда и атмосферные явления</li><li>Звук и акустические колебания</li><li>Давление воздуха</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Воздух + Огонь — распространение пламени и горячие вихри</li><li>Воздух + Вода — туман, облака и погодные процессы</li><li>Воздух + Эфир — возможная передача сигналов тонким сущностям</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Звук относится к Воздуху как колебание среды. Это не означает автоматического управления всеми видами волн.</div></div></article><article class="school-card" style="--school:#c5a77b">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Земля">
+<defs><radialGradient id="g3"><stop stop-color="#c5a77b" stop-opacity=".55"/><stop offset="1" stop-color="#c5a77b" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g3)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#c5a77b" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#c5a77b" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#c5a77b" fill-opacity=".13" stroke="#c5a77b" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#c5a77b" font-weight="700">◆</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Стихийные школы</div><h3>Земля</h3><p>Твёрдые вещества, минералы, камень, почва, металлы, кристаллы и их структура.</p>
+<h4>Внутренние специализации</h4><ul><li>Камень и горные породы</li><li>Почва, песок и грунт</li><li>Минералы и металлы</li><li>Кристаллические структуры</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Земля + Огонь — магма и плавление</li><li>Земля + Вода — глина и водно-минеральные смеси</li><li>Земля + Развитие — выращивание кристаллов и сложных минеральных структур</li><li>Земля + Энтропия — разрушение структуры материалов</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Управление металлом не означает автоматического создания новых веществ или произвольного изменения химического состава.</div></div></article><article class="school-card" style="--school:#83c58d">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Жизнь">
+<defs><radialGradient id="g4"><stop stop-color="#83c58d" stop-opacity=".55"/><stop offset="1" stop-color="#83c58d" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g4)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#83c58d" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#83c58d" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#83c58d" fill-opacity=".13" stroke="#83c58d" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#83c58d" font-weight="700">❧</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Жизнь и фундаментальные процессы</div><h3>Жизнь</h3><p>Возникновение и поддержание живого состояния, жизненные процессы, жизнеспособность и биологическая организация.</p>
+<h4>Внутренние специализации</h4><ul><li>Жизненные процессы и обмен веществ</li><li>Исцеление и восстановление функций</li><li>Жизнеспособность и иммунные реакции</li><li>Биологическое восприятие</li><li>Размножение и адаптация</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Жизнь + Развитие — регенерация, формирование тканей и органов</li><li>Жизнь + Энтропия — болезни и разрушение биологических функций</li><li>Жизнь + Вода — воздействие на жидкости организма</li><li>Жизнь + Эфир — связь жизненных процессов с тонким телом</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Жизнь поддерживает и восстанавливает живые функции. Формирование сложных новых структур может требовать Развития. Само по себе исцеление не обязано быть отдельной составной школой.</div></div></article><article class="school-card" style="--school:#a99abf">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Смерть">
+<defs><radialGradient id="g5"><stop stop-color="#a99abf" stop-opacity=".55"/><stop offset="1" stop-color="#a99abf" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g5)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#a99abf" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#a99abf" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#a99abf" fill-opacity=".13" stroke="#a99abf" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#a99abf" font-weight="700">☾</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Жизнь и фундаментальные процессы</div><h3>Смерть</h3><p>Прекращение жизни, переход из живого состояния в мёртвое и посмертные процессы.</p>
+<h4>Внутренние специализации</h4><ul><li>Угасание и прекращение жизненных процессов</li><li>Определение факта смерти</li><li>Переход от жизни к смерти</li><li>Воздействие на посмертное состояние</li><li>Сохранение мёртвого тела</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Смерть + Жизнь — оживление мёртвого тела как управляемой марионетки</li><li>Смерть + Эфир — духи умерших и призрачные сущности</li><li>Смерть + Энтропия — посмертное разложение</li><li>Смерть + Развитие — формирование сложных посмертных структур</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Смерть не равна физическому разрушению. Убийство огнём может быть обычным следствием воздействия Огня; магическое прекращение жизненных процессов относится к Смерти.</div></div></article><article class="school-card" style="--school:#d5bb72">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Развитие">
+<defs><radialGradient id="g6"><stop stop-color="#d5bb72" stop-opacity=".55"/><stop offset="1" stop-color="#d5bb72" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g6)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#d5bb72" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#d5bb72" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#d5bb72" fill-opacity=".13" stroke="#d5bb72" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#d5bb72" font-weight="700">✺</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Жизнь и фундаментальные процессы</div><h3>Развитие</h3><p>Фундаментальный принцип наращивания организации, усложнения, формирования и укрепления структур любых систем — живых и неживых.</p>
+<h4>Внутренние специализации</h4><ul><li>Формирование структур из имеющегося материала</li><li>Усложнение и дифференциация</li><li>Укрепление и структурная стабилизация</li><li>Рост и наращивание существующих систем</li><li>Совершенствование функций и организации</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Развитие + Жизнь — регенерация и развитие организмов</li><li>Развитие + Земля — выращивание кристаллов</li><li>Развитие + Эфир — усложнение тонких тел и магических конструкций</li><li>Развитие + Смерть — формирование посмертных структур</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Развитие не создаёт материю из ничего и не сводится к увеличению размера. Оно не гарантирует, что результат окажется полезнее или совершеннее во всех отношениях.</div></div></article><article class="school-card" style="--school:#c27d78">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Энтропия">
+<defs><radialGradient id="g7"><stop stop-color="#c27d78" stop-opacity=".55"/><stop offset="1" stop-color="#c27d78" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g7)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#c27d78" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#c27d78" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#c27d78" fill-opacity=".13" stroke="#c27d78" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#c27d78" font-weight="700">⌁</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Жизнь и фундаментальные процессы</div><h3>Энтропия</h3><p>Утрата организации, разрушение связей, деградация, распад структур и потеря устойчивости.</p>
+<h4>Внутренние специализации</h4><ul><li>Деградация и ухудшение свойств</li><li>Распад сложных структур</li><li>Ослабление связей</li><li>Дезорганизация систем</li><li>Износ и потеря устойчивости</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Энтропия + Жизнь — старение, болезни и деградация тканей</li><li>Энтропия + Земля — разрушение минералов и металлов</li><li>Энтропия + Эфир — разрушение тонких тел и магических конструкций</li><li>Энтропия + Смерть — посмертное разложение</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Энтропия не равна Смерти. Она разрушает организацию любых структур, но не обязана прекращать жизнь. Обычное физическое разрушение не требует магии Энтропии.</div></div></article><article class="school-card" style="--school:#b69be7">
+<div class="school-art"><svg viewBox="0 0 320 130" role="img" aria-label="Абстрактная иллюстрация школы Эфир">
+<defs><radialGradient id="g8"><stop stop-color="#b69be7" stop-opacity=".55"/><stop offset="1" stop-color="#b69be7" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="65" r="64" fill="url(#g8)"/>
+<circle cx="160" cy="65" r="40" fill="none" stroke="#b69be7" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="160" cy="65" r="27" fill="none" stroke="#b69be7" stroke-width="2"/>
+<path d="M160 12 L174 51 L213 65 L174 79 L160 118 L146 79 L107 65 L146 51 Z" fill="#b69be7" fill-opacity=".13" stroke="#b69be7" stroke-width="2"/>
+<text x="160" y="78" text-anchor="middle" font-size="39" fill="#b69be7" font-weight="700">◈</text>
+</svg></div>
+<div class="school-body"><div class="school-kicker">Тонкая реальность</div><h3>Эфир</h3><p>Тонкая нематериальная структура реальности: души, духи, тонкие тела, бестелесные сущности, а также структура магических конструкций и заклинаний.</p>
+<h4>Внутренние специализации</h4><ul><li>Восприятие тонких сущностей и структур</li><li>Души и духовные сущности</li><li>Тонкие тела и бестелесность</li><li>Эфирные формы и конструкции</li><li>Структура заклинаний и магических связей</li></ul>
+<h4>Пересечения с другими школами</h4><ul><li>Эфир + Жизнь — связь души, тонкого тела и живого организма</li><li>Эфир + Смерть — духи умерших и посмертное существование</li><li>Эфир + Развитие — формирование и усложнение тонких структур</li><li>Эфир + Энтропия — разрушение духовных и магических структур</li><li>Эфир + материальная школа — взаимодействие тонкой сущности с конкретной стихией</li></ul>
+<div class="boundary"><strong>Граница возможностей.</strong> Эфир не является универсальной магической средой. Он позволяет воздействовать на тонкую сторону реальности, но сам по себе не даёт управления огнём, водой, камнем или другими физическими веществами.</div></div></article></div>
+<h2>Нежить и посмертные формы: важное разграничение</h2>
+<div class="pathway">
+<article><h3>Жизнь + Смерть</h3><p><strong>Зомби-марионетка.</strong> Мёртвое тело приводится в движение и управляется волей мага. Самостоятельной личности и независимой воли нет.</p></article>
+<article><h3>Смерть + Эфир</h3><p><strong>Призрачные сущности.</strong> Работа с духами умерших и посмертными эфирными формами. Физическое тело может отсутствовать.</p></article>
+<article><h3>Жизнь + Смерть + Эфир</h3><p><strong>Сложная нежить.</strong> Кандидаты: личи, разумные вампиры и другие самостоятельные существа, сохраняющие личность или собственную волю.</p></article>
+</div>
+<p class="section-intro">Это не жёсткие рецепты для каждого существа. Конкретный состав зависит от природы сущности и её свойств. Некромантия — кандидат на составную школу Жизнь + Смерть + Эфир; призрачные формы не обязаны включать Жизнь.</p>
+<h2>Примеры специализаций и составных направлений</h2>
+<div class="matrix"><table><thead><tr><th>Направление</th><th>Основа</th><th>Предварительный статус</th></tr></thead><tbody>
+<tr><td>Лёд</td><td>Вода</td><td>Внутренняя специализация</td></tr>
+<tr><td>Пар</td><td>Вода; расширение через Огонь</td><td>Граница требует уточнения</td></tr>
+<tr><td>Магма</td><td>Огонь + Земля</td><td>Межшкольная специализация</td></tr>
+<tr><td>Выращивание кристаллов</td><td>Земля + Развитие</td><td>Межшкольная специализация</td></tr>
+<tr><td>Регенерация</td><td>Жизнь + Развитие</td><td>Кандидат в специализацию/составную область</td></tr>
+<tr><td>Старение и биологическая деградация</td><td>Жизнь + Энтропия</td><td>Межшкольное направление</td></tr>
+<tr><td>Зомби-марионетки</td><td>Жизнь + Смерть</td><td>Межшкольная специализация</td></tr>
+<tr><td>Некромантия</td><td>Жизнь + Смерть + Эфир</td><td>Кандидат в составную школу</td></tr>
+</tbody></table></div>
+<h2>Правила, которые защищают систему от разрастания</h2>
+<ul>
+<li>Не всякая математически возможная комбинация должна становиться самостоятельной школой.</li>
+<li>Специализация имеет собственный узкий спектр эффектов и не открывает полный спектр базовых компонентов.</li>
+<li>Составная школа должна иметь самостоятельную область применения, внутренне целостный набор эффектов и практический выигрыш перед простым сочетанием компонентов.</li>
+<li>Количество компонентов само по себе не определяет силу. Три школы не обязаны быть сильнее двух.</li>
+<li>Магические операции — создание, изменение, разрушение, усиление, ослабление, перемещение, восприятие, защита и другие — рассматриваются как отдельная ось, а не как школы.</li>
+<li>Конкретный эффект определяется сочетанием школы или школ, операции, уровня мастерства, цели и ограничений.</li>
+</ul>
+<h2>Открытые вопросы</h2>
+<ul>
+<li>Какие кандидаты действительно заслуживают статуса специализации, а какие остаются отдельными эффектами?</li>
+<li>Какие направления должны стать самостоятельными составными школами?</li>
+<li>Каковы требования к освоению компонентов, специализаций и составных школ?</li>
+<li>Какие преимущества дают составные школы: сила, точность, дальность, экономичность или устойчивость?</li>
+<li>Как классифицировать регенерацию, адаптацию, болезни, старение и отдельные виды нежити?</li>
+<li>Какими будут девять магических стратегических ресурсов и их технологические зависимости?</li>
+<li>Как устроить полный перечень магических операций и сборку эффектов?</li>
+</ul>
+<footer class="site-footer">Астральные цивилизации · Магическая система. Утверждённый фундамент отделён от рабочих гипотез.</footer>
+</main></body></html>
